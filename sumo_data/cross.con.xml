@@ -1,0 +1,21 @@
+<connections>
+    <connection from="N2C" to="C2S" lane="0:0" dir="s" state="M"/>
+    <connection from="N2C" to="C2S" lane="1:1" dir="s" state="M"/>
+    <connection from="N2C" to="C2W" lane="0:0" dir="r" state="m"/>
+    <connection from="N2C" to="C2E" lane="1:1" dir="l" state="m"/>
+    
+    <connection from="S2C" to="C2N" lane="0:0" dir="s" state="M"/>
+    <connection from="S2C" to="C2N" lane="1:1" dir="s" state="M"/>
+    <connection from="S2C" to="C2E" lane="0:0" dir="r" state="m"/>
+    <connection from="S2C" to="C2W" lane="1:1" dir="l" state="m"/>
+    
+    <connection from="E2C" to="C2W" lane="0:0" dir="s" state="M"/>
+    <connection from="E2C" to="C2W" lane="1:1" dir="s" state="M"/>
+    <connection from="E2C" to="C2N" lane="0:0" dir="r" state="m"/>
+    <connection from="E2C" to="C2S" lane="1:1" dir="l" state="m"/>
+    
+    <connection from="W2C" to="C2E" lane="0:0" dir="s" state="M"/>
+    <connection from="W2C" to="C2E" lane="1:1" dir="s" state="M"/>
+    <connection from="W2C" to="C2S" lane="0:0" dir="r" state="m"/>
+    <connection from="W2C" to="C2N" lane="1:1" dir="l" state="m"/>
+</connections>

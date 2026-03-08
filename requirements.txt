@@ -1,0 +1,6 @@
+ultralytics
+traci
+streamlit
+opencv-python
+pandas
+sumolib

@@ -1,0 +1,23 @@
+<routes>
+    <vType id="car" accel="0.8" decel="4.5" sigma="0.5" length="5.0" minGap="2.5" maxSpeed="15.0" guiShape="passenger"/>
+
+    <route id="N_S" edges="N2C C2S"/>
+    <route id="S_N" edges="S2C C2N"/>
+    <route id="E_W" edges="E2C C2W"/>
+    <route id="W_E" edges="W2C C2E"/>
+    <route id="N_E" edges="N2C C2E"/>
+    <route id="S_W" edges="S2C C2W"/>
+    <route id="E_N" edges="E2C C2N"/>
+    <route id="W_S" edges="W2C C2S"/>
+
+    <!-- Generate traffic flows -->
+    <flow id="flow_N_S" type="car" route="N_S" begin="0" end="3600" probability="0.1" />
+    <flow id="flow_S_N" type="car" route="S_N" begin="0" end="3600" probability="0.1" />
+    <flow id="flow_E_W" type="car" route="E_W" begin="0" end="3600" probability="0.05" />
+    <flow id="flow_W_E" type="car" route="W_E" begin="0" end="3600" probability="0.05" />
+    
+    <flow id="flow_N_E" type="car" route="N_E" begin="0" end="3600" probability="0.02" />
+    <flow id="flow_S_W" type="car" route="S_W" begin="0" end="3600" probability="0.02" />
+    <flow id="flow_E_N" type="car" route="E_N" begin="0" end="3600" probability="0.02" />
+    <flow id="flow_W_S" type="car" route="W_S" begin="0" end="3600" probability="0.02" />
+</routes>

@@ -1,0 +1,1 @@
+{"step": 3590, "densities": {"North": 1, "South": 2, "East": 1, "West": 1}, "ns_traffic": 3, "ew_traffic": 2, "current_phase": "Phase 2", "current_phase_index": 2, "time_remaining_sec": 6.0, "emergency_override": null, "siren_active": false, "visual_emergency_spotted": false, "timestamp": 1772949599.3766785}
